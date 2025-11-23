@@ -11,7 +11,7 @@ abstract class AppDatabase : RoomDatabase() {
 }
 val applicationContext: Context
     get() {
-        TODO()
+        return applicationContext
     }
 
 val database = Room.databaseBuilder(
