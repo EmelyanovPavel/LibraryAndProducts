@@ -9,7 +9,6 @@ import androidx.room.RoomDatabase
 abstract class AppDatabase : RoomDatabase() {
     abstract fun bookDao(): BookDao
 }
-
 val applicationContext: Context
     get() {
         TODO()

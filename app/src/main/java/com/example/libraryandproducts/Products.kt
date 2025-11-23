@@ -30,7 +30,6 @@ fun main() {
     println(warehouse.getCategory("Fruits").products)
     println(warehouse.getCategory("Vegetables").products)
     println(warehouse.getCategory("Drinks").products)
-
     // Повторное обращение — данные уже загружены
     println(warehouse.getCategory("Fruits").products)
 }
